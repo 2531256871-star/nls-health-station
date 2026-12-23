@@ -49,3 +49,9 @@ website/
 2. 在 `data/episodes.json` 的 `episodes` 数组追加一项
 3. 更新 `rss.xml` 的 enclosure 绝对地址
 4. push GitHub → Pages 自动部署
+
+## 许可证
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本仓库中的原创代码和内容均采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。使用、修改或分发时，请保留版权声明、许可声明和第 2 条排除条款。第三方材料仍适用其各自的许可条件。
